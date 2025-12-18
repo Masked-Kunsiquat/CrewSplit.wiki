@@ -1,1 +1,58 @@
-Welcome to the CrewSplit wiki!
+# Welcome to the CrewSplit wiki!
+
+CrewSplit is a deterministic, family-focused trip expense-splitting app built with Expo (Android & iOS).
+
+## Core Principles
+1. Deterministic: Same inputs always produce same outputs.
+2. Local-first: Fully functional offline.
+3. Auditable: All computations are traceable to source data.
+4. Zero friction: Minimal input, maximum clarity.
+
+## Features
+- Trip Management: Create and manage trips with custom currencies and date ranges.
+- Expense Tracking: Track expenses with categories, custom splits, and multi-currency support.
+- Smart Settlement: Automatic calculation of who owes whom using a transaction minimization algorithm.
+- Participant Management: Add participants with color-coded avatars.
+- Display Currency: View all amounts in your preferred currency with real-time conversion.
+- Offline-First: Full functionality without an internet connection.
+
+## Tech Stack
+- Framework: Expo (React Native)
+- Routing: Expo Router
+- Language: TypeScript
+- Database: SQLite (`expo-sqlite`) + Drizzle ORM
+- State: Zustand
+- Testing: Jest
+
+## Getting Started
+### Installation
+
+```bash
+npm install
+```
+
+### Development
+
+```bash
+# Stat Expo development server
+npm start
+
+# Run on iOS/Android
+npm run ios
+npm run andorid
+```
+
+### Testing
+
+```bash
+npm test
+```
+
+## Documentation Map
+- [[Architecture & Agents]]: Understand the role-based agent system and module structure.
+
+- [[Developer Guidelines]]: Coding standards, testing strategies, and workflow rules.
+
+- [[Settlement Module Overview]]: Deep dive into the pure math engine.
+
+- [[FX Implementation Summary]]: Details on the multi-currency architecture.
