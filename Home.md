@@ -36,7 +36,11 @@ End-user guides are listed first. Developer and architecture references are list
 
 ### Developer Docs
 - [[Architecture & Agents]]: Understand the role-based agent system and module structure.
+- [[Documentation Overview]]: Entry point for developer documentation links.
 - [[Developer Guidelines]]: Coding standards, testing strategies, and workflow rules.
 
 - [[Settlement Module Overview]]: Deep dive into the pure math engine.
 - [[FX Implementation Summary]]: Details on the multi-currency architecture.
+- [[Onboarding Quick Start]]: Implementation order and key files for onboarding.
+- [[Settlements Index]]: Entry point for settlement feature documentation.
+- [[FX Schema Quick Reference]]: Schema and query quick card for FX rates.
