@@ -49,6 +49,9 @@ npm test
 ```
 
 ## Documentation Map
+End-user guides are listed first. Developer and architecture references are listed second.
+
+### End User Docs
 - [[Getting Started]]: Install, create your first trip, and add your first expense.
 - [[Trips]]: Create trips, manage participants, and configure trip settings.
 - [[Expenses]]: Add expenses, choose payers, and customize splits.
@@ -56,10 +59,9 @@ npm test
 - [[Offline and Backup]]: Local-first storage, exports, and optional sync.
 - [[FAQ]]: Quick answers to common questions.
 
+### Developer Docs
 - [[Architecture & Agents]]: Understand the role-based agent system and module structure.
-
 - [[Developer Guidelines]]: Coding standards, testing strategies, and workflow rules.
 
 - [[Settlement Module Overview]]: Deep dive into the pure math engine.
-
 - [[FX Implementation Summary]]: Details on the multi-currency architecture.

@@ -1,4 +1,4 @@
-### General
+### End User Docs
 * [[Home]]
 * [[Getting Started]]
 * [[Trips]]
@@ -6,10 +6,11 @@
 * [[Settlement]]
 * [[Offline and Backup]]
 * [[FAQ]]
+
+### Developer Docs
 * [[Architecture & Agents]]
 * [[Developer Guidelines]]
 
-### Modules
 #### Settlement
 * [[Settlement Module Overview]]
 * [[Settlement Math Verification]]
