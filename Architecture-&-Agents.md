@@ -49,5 +49,4 @@ src/
   store/
   db/
   utils/
-  docs/
 ```

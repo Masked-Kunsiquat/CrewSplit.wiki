@@ -21,7 +21,7 @@ npm start
 
 # Run on iOS/Android
 npm run ios
-npm run andorid
+npm run android
 ```
 
 ### Testing

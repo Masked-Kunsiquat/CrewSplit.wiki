@@ -46,3 +46,7 @@ Every number in the final output can be traced back to source data:
 * Net positions derive from summing normalized amounts.
 * Settlements derive from the greedy matching of net positions.
 * **No "magic numbers" or hidden state are used.**
+
+## See Also
+- [[Settlement Module Overview]]
+- [[Settlements Summary]]

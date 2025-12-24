@@ -409,6 +409,6 @@ Migration is successful when:
 ## References
 
 - **Project Guidelines**: `CLAUDE.md`, `AGENTS.md`
-- **FX Strategy**: `FX-Gameplan.md`
+- **FX Overview**: `FX-Implementation-Summary.md`
 - **Migration Best Practices**: `src/db/migrations/README.md`
 - **Existing Schema Patterns**: `src/db/schema/expenses.ts` (multi-currency), `src/db/schema/expense-categories.ts` (reference data)

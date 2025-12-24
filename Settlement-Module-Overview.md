@@ -56,3 +56,7 @@ All functions have been verified to satisfy the following:
 * ✅ **No Mutations:** Inputs are never modified.
 * ✅ **No External State:** No global variables or system clocks.
 * ✅ **Traceability:** Every output number can be mathematically traced to a specific input.
+
+## See Also
+- [[Settlements Summary]]
+- [[Settlements Index]]
