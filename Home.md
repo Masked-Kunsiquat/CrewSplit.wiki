@@ -42,5 +42,6 @@ End-user guides are listed first. Developer and architecture references are list
 - [[Settlement Module Overview]]: Deep dive into the pure math engine.
 - [[FX Implementation Summary]]: Details on the multi-currency architecture.
 - [[Onboarding Quick Start]]: Implementation order and key files for onboarding.
+- [[Participants Module Overview]]: Structure, queries, and responsibilities.
 - [[Settlements Index]]: Entry point for settlement feature documentation.
 - [[FX Schema Quick Reference]]: Schema and query quick card for FX rates.

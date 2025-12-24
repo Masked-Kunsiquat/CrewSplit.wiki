@@ -15,6 +15,13 @@
 #### Onboarding
 * [[Onboarding Quick Start]]
 
+#### Participants
+* [[Participants Module Overview]]
+* [[Participants Repository]]
+* [[Participants Hooks]]
+* [[Participants Screens]]
+* [[Participants Queries]]
+
 #### Settlements
 * [[Settlements Summary]]
 * [[Settlements Index]]
