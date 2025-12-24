@@ -13,6 +13,3 @@
 * [[FX Schema Design]]
 * [[FX UI Components]]
 * [[FX Migration Plan]]
-
-### Future
-* [[Roadmap - AI & Automation]]
