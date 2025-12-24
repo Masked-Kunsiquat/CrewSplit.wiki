@@ -15,4 +15,4 @@
 * [[FX Migration Plan]]
 
 ### Future
-* [[Roadmap: AI & Automation]]
+* [[Roadmap - AI & Automation]]
