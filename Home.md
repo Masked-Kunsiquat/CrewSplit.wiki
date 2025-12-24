@@ -49,6 +49,13 @@ npm test
 ```
 
 ## Documentation Map
+- [[Getting Started]]: Install, create your first trip, and add your first expense.
+- [[Trips]]: Create trips, manage participants, and configure trip settings.
+- [[Expenses]]: Add expenses, choose payers, and customize splits.
+- [[Settlement]]: Read balances and understand suggested payments.
+- [[Offline and Backup]]: Local-first storage, exports, and optional sync.
+- [[FAQ]]: Quick answers to common questions.
+
 - [[Architecture & Agents]]: Understand the role-based agent system and module structure.
 
 - [[Developer Guidelines]]: Coding standards, testing strategies, and workflow rules.

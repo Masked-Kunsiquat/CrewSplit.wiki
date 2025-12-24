@@ -1,5 +1,11 @@
 ### General
 * [[Home]]
+* [[Getting Started]]
+* [[Trips]]
+* [[Expenses]]
+* [[Settlement]]
+* [[Offline and Backup]]
+* [[FAQ]]
 * [[Architecture & Agents]]
 * [[Developer Guidelines]]
 
