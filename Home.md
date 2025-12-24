@@ -16,37 +16,12 @@ CrewSplit is a deterministic, family-focused trip expense-splitting app built wi
 - Display Currency: View all amounts in your preferred currency with real-time conversion.
 - Offline-First: Full functionality without an internet connection.
 
-## Tech Stack
-- Framework: Expo (React Native)
-- Routing: Expo Router
-- Language: TypeScript
-- Database: SQLite (`expo-sqlite`) + Drizzle ORM
-- State: Zustand
-- Testing: Jest
+## Downloads
+[Release artifacts are published as APK files named with semantic versions.](https://github.com/Masked-Kunsiquat/CrewSplit/releases)
+`crewsplit-vX.Y.Z.apk`
 
-## Getting Started
-### Installation
-
-```bash
-npm install
-```
-
-### Development
-
-```bash
-# Stat Expo development server
-npm start
-
-# Run on iOS/Android
-npm run ios
-npm run andorid
-```
-
-### Testing
-
-```bash
-npm test
-```
+## Issues and Feedback
+[Open a GitHub issue](https://github.com/Masked-Kunsiquat/CrewSplit/issues) to report bugs, request features, or ask questions.
 
 ## Documentation Map
 End-user guides are listed first. Developer and architecture references are listed second.

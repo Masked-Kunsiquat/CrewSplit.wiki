@@ -8,6 +8,28 @@ This page outlines the standards for working on the CrewSplit codebase.
 - `npm run lint`: Run ESLint.
 - `npm drizzle-kit generate`: Generate migrations.
 
+## Project Setup
+### Installation
+```bash
+npm install
+```
+
+### Development
+```bash
+# Start Expo development server
+npm start
+
+# Run on iOS/Android
+npm run ios
+npm run andorid
+```
+
+### Testing
+```bash
+npm test
+```
+
+
 ## Architecture Principles
 ### 1. Module Colocation
 Each domain module is fully colocated under `src/modules/<domain>/`:
