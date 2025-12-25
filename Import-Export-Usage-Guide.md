@@ -10,7 +10,7 @@ Create a route file for the import/export screen:
 
 ```typescript
 // app/import-export.tsx
-import { ImportExportScreen } from '@modules/import-export';
+import { ImportExportScreen } from "@modules/import-export";
 
 export default ImportExportScreen;
 
@@ -55,6 +55,7 @@ function SettingsMenu() {
 Full-featured screen for import/export operations.
 
 **Features:**
+
 - Export Current Trip (when tripId param provided)
 - Export Full Database
 - Import from File
@@ -84,6 +85,7 @@ function TripDashboard({ tripId }: { tripId: string }) {
 Compact component for Settings screens.
 
 **Features:**
+
 - Backup Database button
 - Restore from Backup button
 - Informational tip
@@ -222,7 +224,7 @@ function CustomImportButton() {
 interface UseImportReturn {
   importFromFile: (
     conflictResolution?: ConflictStrategy,
-    options?: ImportOptions
+    options?: ImportOptions,
   ) => Promise<void>;
 
   previewImport: (file: any) => Promise<ImportPreview>;
@@ -231,7 +233,7 @@ interface UseImportReturn {
   result: ImportResult[] | null;
 }
 
-type ConflictStrategy = 'skip' | 'replace' | 'generate_new_ids';
+type ConflictStrategy = "skip" | "replace" | "generate_new_ids";
 
 interface ImportOptions {
   validateForeignKeys?: boolean;
@@ -246,7 +248,7 @@ For advanced use cases, use the services directly:
 ### ExportService
 
 ```typescript
-import { ExportService } from '@modules/import-export';
+import { ExportService } from "@modules/import-export";
 
 const exportService = new ExportService();
 
@@ -268,28 +270,30 @@ const globalData = await exportService.exportGlobalData({
 });
 
 // Write to file and share
-await exportService.writeToFile(tripData, 'trip-backup.json');
+await exportService.writeToFile(tripData, "trip-backup.json");
 ```
 
 ### ImportService
 
 ```typescript
-import { ImportService } from '@modules/import-export';
+import { ImportService } from "@modules/import-export";
 
 const importService = new ImportService();
 
 // Import from file (opens file picker)
-const results = await importService.importFromFile('skip', {
+const results = await importService.importFromFile("skip", {
   validateForeignKeys: true,
   dryRun: false,
 });
 
 // Preview import conflicts
 const preview = await importService.previewImport(exportData);
-console.log(`${preview.totalRecords} records, ${preview.totalConflicts} conflicts`);
+console.log(
+  `${preview.totalRecords} records, ${preview.totalConflicts} conflicts`,
+);
 
 // Import from parsed data
-const results = await importService.importFromData(exportData, 'replace');
+const results = await importService.importFromData(exportData, "replace");
 
 // Get import summary
 const summary = importService.getImportSummary(results);
@@ -335,11 +339,13 @@ console.log(`Success: ${summary.successCount}, Errors: ${summary.errorCount}`);
 The hooks handle all errors automatically with user-facing alerts:
 
 **Export Errors:**
+
 - File system access denied
 - Insufficient storage
 - Invalid data format
 
 **Import Errors:**
+
 - Invalid JSON structure
 - Unsupported file version
 - Missing required fields

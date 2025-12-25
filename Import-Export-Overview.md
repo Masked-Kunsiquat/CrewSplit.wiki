@@ -88,8 +88,8 @@ Each database table implements the `ExportableEntity` interface:
 ```typescript
 interface ExportableEntity<T> {
   name: string;
-  dependencies: string[];  // Export order (parents before children)
-  scope: 'global' | 'trip' | 'both';
+  dependencies: string[]; // Export order (parents before children)
+  scope: "global" | "trip" | "both";
 
   export(context: ExportContext): Promise<T[]>;
   import(records: T[], context: ImportContext): Promise<ImportResult>;
@@ -121,7 +121,7 @@ await db.transaction(async (tx) => {
     conflictResolution,
     validateForeignKeys: true,
     dryRun: false,
-    tx,  // Transaction passed to all entities
+    tx, // Transaction passed to all entities
   };
 
   for (const entity of entities) {
@@ -133,11 +133,12 @@ await db.transaction(async (tx) => {
 Each entity uses the transaction for all database operations:
 
 ```typescript
-const dbClient = context.tx ?? db;  // Use transaction if provided
+const dbClient = context.tx ?? db; // Use transaction if provided
 await dbClient.insert(table).values(record);
 ```
 
 This ensures:
+
 - **All-or-nothing**: Either all entities import successfully or none do
 - **Automatic rollback**: Any error triggers complete rollback
 - **Data integrity**: No partial imports that could corrupt the database
