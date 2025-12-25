@@ -9,6 +9,7 @@ See [Onboarding-System-Spec.md](Onboarding-System-Spec.md) for complete specific
 ## Implementation Order
 
 ### 1. Database Schema
+
 **Create schema files:**
 
 ```bash

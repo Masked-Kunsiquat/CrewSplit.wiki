@@ -3,9 +3,11 @@
 This page describes the participants module structure, data model, and entry points.
 
 ## Module Location
+
 `src/modules/participants/`
 
 ## Structure (Current)
+
 ```
 src/modules/participants/
   hooks/
@@ -17,9 +19,11 @@ src/modules/participants/
 ```
 
 ## Schema
+
 Defined in `src/db/schema/participants.ts`.
 
 Fields:
+
 - `id`: primary key (UUID)
 - `trip_id`: foreign key to trips (CASCADE on delete)
 - `name`: participant name
@@ -27,16 +31,20 @@ Fields:
 - `created_at`, `updated_at`: ISO timestamps
 
 ## Types
+
 Defined in `src/modules/participants/types.ts`.
+
 - `Participant`
 - `CreateParticipantInput`
 - `UpdateParticipantInput`
 
 ## Routes
+
 - `/trips/[id]/participants` -> `ManageParticipantsScreen`
 - `/trips/[id]/participants/[participantId]` -> `ParticipantDetailsScreen`
 
 ## Data Flow (Typical)
+
 UI -> hooks -> repository -> SQLite (Drizzle)
 
 - List view uses `useParticipants(tripId)`.
@@ -44,11 +52,13 @@ UI -> hooks -> repository -> SQLite (Drizzle)
 - Detail view merges participants, expenses, and settlements.
 
 ## Entry Points
+
 - [[Participants Repository]]
 - [[Participants Hooks]]
 - [[Participants Screens]]
 - [[Participants Queries]]
 
 ## Related Docs
+
 - [[Developer Guidelines]]
 - [[Trips]]
